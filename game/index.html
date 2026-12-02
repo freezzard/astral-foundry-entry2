@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Astral Foundry — an original arcade wave shooter. Forge your ship in a dying star, break eight kinds of ember-foe, and bring down the Slag Titan.">
+<title>Astral Foundry</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #070312; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; outline: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Astral Foundry: fly the forge-ship, shoot the ember-foes, survive the waves and the Slag Titan"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript><p style="color:#f4f1e6;font:20px system-ui,sans-serif;text-align:center">Astral Foundry needs JavaScript to play.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
